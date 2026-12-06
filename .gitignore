@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+local/
+out/
+*.db
+*.sqlite*
+CmMgr*
+CmPlr*
+Squads*
+Settings*
+Assets*
+global_names.json
+global_teams.json
